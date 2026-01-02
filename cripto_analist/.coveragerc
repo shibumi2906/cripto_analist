@@ -1,0 +1,11 @@
+[run]
+source = app
+omit = 
+    tests/*
+    */__pycache__/*
+    */venv/*
+
+[report]
+fail_under = 80
+precision = 2
+
