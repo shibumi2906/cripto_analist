@@ -117,6 +117,7 @@ python -m app.main
 
 ## Структура проекта
 
+
 ```
 cripto_analist/
 ├── .coveragerc                          # Конфигурация coverage для тестов
